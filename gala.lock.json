@@ -11,27 +11,27 @@
   },
   "schemas": {
     "package": "@rathnasgala2/schemas",
-    "version": "3.10.0",
-    "integrity": "sha256:2722a4e582279db1df21e96c1b46fb211688bcf05d6ee328e78636d63160b908",
+    "version": "3.72.0",
+    "integrity": "sha256:112bfd7d8bbc27301d5b0130ce86305be94fe78f3f1192d74bbe467bfa66d1f2",
     "registry": "https://registry.npmjs.org/",
     "contractVersion": "3.0.0",
     "compatibleWith": "^3.0.0"
   },
   "template": {
     "package": "@rathnasgala2/template",
-    "version": "4.1.0",
-    "integrity": "sha256:1677af31aca820839c3e70653e67e38cb29fdc7230c757a1b0e961df37bb0773",
+    "version": "4.33.4",
+    "integrity": "sha256:cc7200221c48d79dcf0850546042cd3a23727d87ba33866adc9fd969dd4be924",
     "registry": "https://registry.npmjs.org/",
-    "contractVersion": "4.0.0",
+    "contractVersion": "4.1.0",
     "compatibleWith": "^4.0.0",
     "templateModules": []
   },
   "theme": {
     "package": "@rathnasgala2/theme-default",
-    "version": "4.1.0",
-    "integrity": "sha256:f503eb5d69d515673d2bef43b6cd9cf768f2cee76747055be9c4931a8100ffdb",
+    "version": "4.2.1",
+    "integrity": "sha256:ea1f69574ca58ab201ccb2498536ebdaa7f09b5e98e6d8c064a0326e3ec71a22",
     "registry": "https://registry.npmjs.org/",
-    "contractVersion": "4.0.0",
+    "contractVersion": "4.1.0",
     "compatibleWith": "^4.0.0"
   },
   "publisher": [
@@ -61,8 +61,8 @@
     },
     {
       "package": "@rathnasgala2/adapter-github-pages",
-      "version": "0.1.1",
-      "integrity": "sha256:ab1deb308aa6712baa2461c4aacae613f666fe7054a74817a60f980f74edf554",
+      "version": "0.1.4",
+      "integrity": "sha256:5021c7efd4b3f6e40588e7ab7e7d5af6ad080efa03f14f53044112107a89bb15",
       "registry": "https://registry.npmjs.org/",
       "contractVersion": "2.0.0",
       "compatibleWith": "^2.0.0"
@@ -70,5 +70,5 @@
   ],
   "dependencies": [],
   "dependencyDag": [],
-  "lockDigest": "sha256:c7bd2581c5152d8373a63b11797dbf54d5a89099a43dccf79c4ab5f5c18d1ec2"
+  "lockDigest": "sha256:4aff94ad5a96ef65ee694caab0d4cdbe0a3647fe7fdb35b863fdff0463af7f7d"
 }
